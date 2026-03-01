@@ -1,0 +1,1 @@
+ALTER TABLE public.chat_conversations DROP CONSTRAINT chat_conversations_participant_1_participant_2_key;

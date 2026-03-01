@@ -1,0 +1,22 @@
+project_id = "epvrcezzpxgspsbhmsyq"
+
+[functions.manage-user]
+verify_jwt = false
+
+[functions.password-reset-otp]
+verify_jwt = false
+
+[functions.check-subscription]
+verify_jwt = false
+
+[functions.create-checkout]
+verify_jwt = false
+
+[functions.customer-portal]
+verify_jwt = false
+
+[functions.send-chat-email]
+verify_jwt = false
+
+[functions.send-admin-notification]
+verify_jwt = false
